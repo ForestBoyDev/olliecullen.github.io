@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello from Studio ForestBoy | DevLog</title>
+<meta name="description" content="The first Studio ForestBoy DevLog: a first look at Project Sapling, the grass whistle, and what we worked on in December.">
+<meta property="og:title" content="Hello from Studio ForestBoy">
+<meta property="og:description" content="The first Studio ForestBoy DevLog: a first look at Project Sapling, the grass whistle, and what we worked on in December.">
+<meta property="og:image" content="https://studioforestboy.com/devlog/hello-from-studio-forestboy/images/sapling-mystic-ruins.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Nunito+Sans:wght@400;700;800&family=Uncial+Antiqua&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c1510;color:#e6e0cf;font:17px/1.7 'Nunito Sans',sans-serif}
+a{color:#e3c77a}a:hover{color:#f3dfa4}
+header{background:#0c1510;border-bottom:1px solid #1f3127}
+.bar{max-width:1320px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#f1ecdd;font:700 21px Fraunces,serif}
+.brand img{height:40px;width:auto}
+.band{background:#2e4b35}
+.band div{max-width:760px;margin:0 auto;padding:56px 28px 48px}
+.kicker{margin:0 0 10px;color:#d2d8cb;font-weight:800;font-size:15px}
+h1{margin:0;font:900 clamp(36px,6vw,52px)/1.05 Fraunces,serif;color:#f1ecdd}
+.slogan{margin:14px 0 0;font:20px 'Uncial Antiqua',Fraunces,serif;color:#e6e0cf}
+article{max-width:760px;margin:0 auto;padding:48px 28px 88px}
+article p{margin:0 0 20px}
+h2{margin:48px 0 16px;font:700 32px/1.15 Fraunces,serif;color:#f1ecdd}
+h3{margin:32px 0 10px;font:700 23px/1.2 Fraunces,serif;color:#f1ecdd}
+figure{margin:28px 0 32px}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#1b2e23}
+figcaption{margin-top:10px;color:#a9b8a8;font-size:15px;font-style:italic}
+.sign{margin-top:28px;font-weight:800;color:#f1ecdd}
+footer{background:#080e0b;border-top:1px solid #1f3127}
+footer div{max-width:1320px;margin:0 auto;padding:32px 28px;color:#93a293;font-size:15px}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="/"><img src="images/logo-mark.png" alt="">Studio ForestBoy</a></div></header>
+<section class="band"><div>
+<p class="kicker">DevLog · December 2026 round-up</p>
+<h1>Hello from Studio ForestBoy</h1>
+<p class="slogan">a little studio with a celtic heart</p>
+</div></section>
+<article>
+<p>Welcome to the first Studio ForestBoy DevLog. At the end of each month we&#8217;ll post a round-up like this one, covering what we&#8217;ve been building, what&#8217;s changed and what&#8217;s coming next. Later on we&#8217;d like to add video DevLogs too.</p>
+<p>This first round-up is all about Project Sapling: what the game is, how the grass whistle works, and how the first areas are coming together.</p>
+<h2>Project Sapling</h2>
+<p>Project Sapling is our first game, a small 3D adventure built around exploration and puzzles.</p>
+<figure><img src="images/sapling-mystic-ruins.jpg" alt="The Mystic Ruins in Project Sapling: a grassy clearing with glowing lanterns, stone stairs and waterfalls" loading="lazy"><figcaption>The Mystic Ruins, where Project Sapling begins.</figcaption></figure>
+<p>You play a young adventurer who sets out with his best friend, until something goes wrong. The game is about exploration and discovery. Three ideas guide the design: discovery, a friendship worth chasing, and mystery.</p>
+<figure><img src="images/sapling-hurry-up.jpg" alt="The player&#8217;s best friend calls out &#8220;Hurry up!&#8221; from the top of the stone stairs" loading="lazy"><figcaption>Your best friend leads the way through the ruins.</figcaption></figure>
+<p>We&#8217;re going for a hand-painted, stylised look, with a low camera just behind the player so the world feels large around you. The game is coming to Steam first, and hopefully Nintendo Switch after that, in both English and Irish.</p>
+<h2>December</h2>
+<h3>Starting on the final art</h3>
+<p>Every area in Project Sapling starts as a blockout in Godot: simple shapes that let us test layout, pacing and puzzles before any art exists. This month we began building the final art in Blender on top of those blockouts, starting with the Mystic Ruins, where the game opens. We swap the new art into the game regularly so we can see how it plays. A 3D artist is also joining us to help bring the ruins up to a finished standard.</p>
+<figure><img src="images/sapling-blender-blockout.jpg" alt="The Mystic Ruins blockout open in Blender, ready for the final art" loading="lazy"><figcaption>The Mystic Ruins blockout in Blender, before the final art goes on.</figcaption></figure>
+<h3>The grass whistle</h3>
+<p>The grass whistle is one of the main tools in the game. Shrines around the world are dormant, and to wake one you play a short tune: notes appear around a dial as it fills, and you hit them in time. We built a small practice level to test the timing and feel. Expect to see the whistle a lot.</p>
+<figure><img src="images/grass-whistle.gif" alt="Playing the grass whistle at a shrine: flowers spring up around the player and rings of light push back the purple grass" loading="lazy"><figcaption>Playing the grass whistle at a shrine, and the flowers that follow.</figcaption></figure>
+<h3>Planning The Cave</h3>
+<p>After the Mystic Ruins comes The Cave, the game&#8217;s first dungeon. As it&#8217;s the first, we&#8217;re keeping the puzzles simple and putting the focus on mood: quiet, a little lonely, and building towards a few big reveals.</p>
+<h2>Coming up in January</h2>
+<p>We&#8217;ll keep working on the Mystic Ruins art and start blocking out The Cave. We&#8217;re also setting up Project Sapling&#8217;s Steam page, and we&#8217;ll share the link as soon as it&#8217;s live so you can wishlist the game.</p>
+<p>See you next month.</p>
+<p class="sign">Studio ForestBoy</p>
+</article>
+<footer><div>© 2027 Studio ForestBoy Ltd</div></footer>
+</body>
+</html>
